@@ -1,56 +1,62 @@
 
-
-# 1\. Development Mode
+## Installation And Test
 
 **Step 1.** Use NPM (Locate your current directory of project, and enter the following command.) or download the latest version from [Github](https://github.com/xizon/uix-kit). For nodejs you have to install some dependencies.
 
 ```sh
-$ npm install uix-kit
+$ sudo npm install uix-kit
 ```
 
 Or clone the repo to get all source files including build scripts: 
 
 ```sh
 $ git clone git://github.com/xizon/uix-kit.git
-$ cd uix-kit
 ```
 
 
-**Step 2.** Before doing all dev stuff make sure you have node installed. After that, run the following code in the main directory to install the node module dependencies.
+**Step 2.** First, using an absolute path into your `"uix-kit/"` folder directory.
 
 ```sh
-$ npm install --only=dev
+$ cd /{your_directory}/uix-kit
 ```
 
 
-**Step 3.** Run the following code to enter development mode.
+**Step 3.** Before doing all dev stuff make sure you have `Node 10+` installed. After that, run the following code in the main directory to install the node module dependencies.
 
 ```sh
-$ gulp default
+$ sudo npm install --save-dev  --unsafe-perm node-sass
 ```
 
-**Step 4.** When you done, please open the browser and enter the following URL to check out.
+
+**Step 4.** Run the following code to enter development mode. The converted ES5 files will be created.
+
+```sh
+$ npm run build
+```
+
+**Step 5.** When you done, please open the browser and enter the following URL to check out.
 
 ```sh
 http://localhost:8080/examples/
 ```
 
-**Step 5.** Directly edit the entries in the components folder in order to modify the core files. (E.g. `examples/assets/css/uix-kit.css`, `examples/assets/css/uix-kit.min.css`, `examples/assets/css/rtl/uix-kit-rtl.css`, `examples/assets/js/uix-kit.js`, `examples/assets/js/uix-kit.min.js` ).
+
+### Note:
+ 
+**ERROR: npm update check failed.**
+
+```sh
+$ sudo chown -R $USER:$(id -gn $USER) /Users/{username}/.config
+```
 
 
-> ### Components:
-> 
-> HTML/JS/CSS Components: `_components/*`  
-> `00.global` and `01.index` are required components.
-
-<p align = "left">
-	<a href="https://www.youtube.com/watch?v=ckYJBMfPtBs"><img src="https://uiux.cc/uix-kit/_screenshots/video-cover.jpg" width="400"></a>
-</p>
 
 * * *
 
 
-# 2\. HTML Structure
+## How To Use
+
+### 1\. HTML Structure
 
 ```html
 
@@ -98,11 +104,11 @@ http://localhost:8080/examples/
         <link rel="stylesheet" href="assets/fonts/fontawesome/font-awesome.min.css?ver=4.5" media="all" />  
         
         <!-- Theme  -->
-        <link rel="stylesheet" href="assets/css/uix-kit.min.css?ver=1.0.0" media="all"/>
+        <link rel="stylesheet" href="../dist/uix-kit.min.css?ver=1.0.0" media="all"/>
         
      
          <!--[if lt IE 10]>
-           <link rel="stylesheet" href="assets/css/uix-kit.IE.css?ver=1.0.0" media="all" />
+           <link rel="stylesheet" href="assets/css/IE.css?ver=1.0.0" media="all" />
         <![endif]-->
         
         
@@ -150,7 +156,7 @@ http://localhost:8080/examples/
 				"ajaxUrl"     : ""   //Eg. https://uiux.cc/wp-admin/admin-ajax.php
 			};
     </script>  
-    <script src="assets/js/uix-kit.min.js?ver=1.0.0"></script>
+    <script src="../dist/uix-kit.min.js?ver=1.0.0"></script>
 
 
   </body>
@@ -161,26 +167,32 @@ http://localhost:8080/examples/
 ```
 
 
-# 3\. File Structures
+### 2\. File Structures
 
 
 ```sh
 
 uix-kit/
 ├── README.md
-├── gulpfile.js
-├── main.js
+├── CHANGELOG.md
+├── CONTRIBUTING.md
 ├── LICENSE
+├── webpack.config.js
 ├── package-lock.json
 ├── package.json
-├── docs/
-├── _grid/
-├── _screenshots/
-├── _components/
-│   ├── 00.global/
-│   ├── 01.*/
-│   └── 02.*/
+├── dist/
+├── misc/
+│   ├── screenshots/
+│   └── grid/
+├── src/
+│   ├── index.js
+│   ├── index-rtl.js
+│   ├── components/
+│   │       ├── _global/
+│   │       ├── _home/
+│   │       └── ...
 ├── examples/
+│   ├── *.html
 │   ├── assets/
 │   │       ├── css/
 │   │       ├── fonts/
@@ -191,3 +203,4 @@ uix-kit/
 │   │       └── js/
 └──
 ```
+
