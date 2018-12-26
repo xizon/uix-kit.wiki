@@ -71,6 +71,12 @@ $ sudo chown -R $USER:$(id -gn $USER) /Users/{username}/.config
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
         <!-- Mobile Settings end -->
         
+		<!-- Vendor
+		============================================= -->
+		<script src="assets/js/wp-jquery/jquery.min.js?ver=3.3.1"></script>
+		<script src="assets/js/wp-jquery/jquery.migrate.min.js?ver=1.4.1"></script>
+        <!-- Vendor  end -->
+
 		<!-- Compatibility
 		============================================= -->
 		<script src="assets/js/min/modernizr.min.js?ver=3.5.0"></script>
@@ -115,8 +121,6 @@ $ sudo chown -R $USER:$(id -gn $USER) /Users/{username}/.config
   
 
     <!-- Vendor -->
-	<script src="assets/js/wp-jquery/jquery.min.js?ver=3.3.1"></script>
-	<script src="assets/js/wp-jquery/jquery.migrate.min.js?ver=1.4.1"></script>
 	<script src="assets/js/min/jquery.easing.min.js?ver=1.3"></script>
     <script src="assets/js/min/jquery.waitforimages.min.js?ver=1.0"></script>
     <script src="assets/js/min/video.min.js?ver=5.19"></script> 
