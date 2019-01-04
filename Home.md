@@ -70,13 +70,16 @@ $ sudo chown -R $USER:$(id -gn $USER) /Users/{username}/.config
 		============================================= -->
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
         <!-- Mobile Settings end -->
-        
+		
+		
 		<!-- Vendor
 		============================================= -->
 		<script src="assets/js/wp-jquery/jquery.min.js?ver=3.3.1"></script>
 		<script src="assets/js/wp-jquery/jquery.migrate.min.js?ver=1.4.1"></script>
         <!-- Vendor  end -->
 
+		
+		
 		<!-- Compatibility
 		============================================= -->
 		<script src="assets/js/min/modernizr.min.js?ver=3.5.0"></script>
@@ -88,14 +91,14 @@ $ sudo chown -R $USER:$(id -gn $USER) /Users/{username}/.config
 		============================================= -->
         
         <!-- Basic  -->
-        <link rel="stylesheet" href="assets/css/bootstrap.min.css?ver=4.1.3" media="all"/>
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css?ver=4.2.1" media="all"/>
 		<link rel="stylesheet" href="assets/css/video.min.css?ver=7.4.1" media="all"/>
 		
         <!-- Icons  -->
         <link rel="stylesheet" href="assets/fonts/fontawesome/font-awesome.min.css?ver=4.5" media="all" />  
         
         <!-- Theme  -->
-        <link rel="stylesheet" href="../dist/uix-kit.min.css?ver=1.0.0" media="all"/>
+        <link rel="stylesheet" href="../dist/css/uix-kit.min.css?ver=1.0.0" media="all"/>
         
      
          <!--[if lt IE 10]>
@@ -152,7 +155,7 @@ $ sudo chown -R $USER:$(id -gn $USER) /Users/{username}/.config
 				"ajaxUrl"     : ""   //Eg. https://uiux.cc/wp-admin/admin-ajax.php
 			};
     </script>  
-    <script src="../dist/uix-kit.min.js?ver=1.0.0"></script>
+    <script src="../dist/js/uix-kit.min.js?ver=1.0.0"></script>
 
 
   </body>
@@ -160,12 +163,10 @@ $ sudo chown -R $USER:$(id -gn $USER) /Users/{username}/.config
 
 
 
-
 ```
 
 
 ### 2\. File Structures
-
 
 ```sh
 
@@ -178,6 +179,26 @@ uix-kit/
 ├── package-lock.json
 ├── package.json
 ├── dist/
+│   ├── css/
+│   │   ├── uix-kit.css
+│   │   ├── uix-kit.css.map
+│   │   ├── uix-kit.min.css
+│   │   ├── uix-kit.min.css.map
+│   │   ├── uix-kit-rtl.css
+│   │   ├── uix-kit-rtl.css.map
+│   │   ├── uix-kit-rtl.min.css
+│   │   └── uix-kit-rtl.min.css.map
+│   └── js/
+│   │   ├── uix-kit.js
+│   │   ├── uix-kit.js.map
+│   │   ├── uix-kit.min.js
+│   │   ├── uix-kit.min.js.map
+│   │   ├── uix-kit-rtl.js
+│   │   ├── uix-kit-rtl.js.map
+│   │   ├── uix-kit-rtl.min.js
+│   │   ├── uix-kit-rtl.min.js.map
+│   │   ├── uix-kit.not-es6.dev.js
+│   │   └── uix-kit.not-es6.dev.js.map
 ├── misc/
 │   ├── screenshots/
 │   └── grid/
