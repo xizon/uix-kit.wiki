@@ -34,7 +34,7 @@ $ sudo npm install --save-dev  --unsafe-perm node-sass
 $ npm run build
 ```
 
-**Step 5.** When you done, please open the browser and enter the following URL to check out.
+**Step 5.** When you done, this will spin up a server that can be accessed at
 
 ```sh
 http://localhost:8080/examples/
