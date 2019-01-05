@@ -198,8 +198,8 @@ uix-kit/
 │   │   ├── uix-kit-rtl.js.map
 │   │   ├── uix-kit-rtl.min.js
 │   │   ├── uix-kit-rtl.min.js.map
-│   │   ├── uix-kit.not-es6.dev.js
-│   │   └── uix-kit.not-es6.dev.js.map
+│   │   ├── uix-kit.concat.es5.dev.js
+│   │   └── uix-kit.concat.es5.dev.js.map
 ├── misc/
 │   ├── screenshots/
 │   └── grid/
