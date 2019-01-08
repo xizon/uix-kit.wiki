@@ -207,9 +207,8 @@ uix-kit/
 │   ├── index.js
 │   ├── index-rtl.js
 │   ├── components/
-│   │       ├── _global/
-│   │       ├── _home/
-│   │       └── ...
+│   │   ├── ES5/
+│   │   └── ES6/
 ├── examples/
 │   ├── *.html
 │   ├── assets/
