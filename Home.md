@@ -5,6 +5,11 @@
 [Official](https://uiux.cc/uix-kit)
 
 
+## Video Getting Started
+
+https://www.youtube.com/watch?v=aRDY9Cr-1-E
+
+
 ## Installation And Test
 You will need to have [node](https://nodejs.org/) setup on your machine. That will output the built distributables to `./dist/*` and `./examples/*.html`.
 
