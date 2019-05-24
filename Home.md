@@ -56,10 +56,28 @@ http://localhost:8080/examples/
 
 ### Note:
  
-**ERROR: npm update check failed.**
+**a) ERROR: npm update check failed.**
 
 ```sh
 $ sudo chown -R $USER:$(id -gn $USER) /Users/{username}/.config
+```
+
+**b) Site Info Configuration**
+
+You can update the Placeholders in Templates by modifying the Site Info configuration of `package.json`. Like this:
+
+```json
+{
+  "author": "UIUX Lab",
+  "name": "uix-kit",
+  "email": "uiuxlab@gmail.com",
+  "version": "1.0.0",
+  "projectName": "Uix Kit",
+  "createdInfo": "UIUX Lab (https://uiux.cc)",
+  "projectURL": "https://uiux.cc",
+  "description": "A free web kits for fast web design and development, compatible with Bootstrap v4.",
+  ...
+}
 ```
 
 
