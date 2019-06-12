@@ -2,7 +2,10 @@
 
 [https://xizon.github.io/uix-kit/examples/](https://xizon.github.io/uix-kit/examples/)
 
-[Official](https://uiux.cc/uix-kit)
+GitHub pages can only serve static content, and there is no way to run PHP or get Ajax request on the pages. You need to visit the link below to see some special demos &#128071;
+
+[https://uiux.cc/uix-kit](https://uiux.cc/uix-kit) 
+
 
 
 ## Video Getting Started
@@ -198,9 +201,7 @@ uix-kit/
 │   │   ├── uix-kit-rtl.js
 │   │   ├── uix-kit-rtl.js.map
 │   │   ├── uix-kit-rtl.min.js
-│   │   ├── uix-kit-rtl.min.js.map
-│   │   ├── uix-kit.concat.es5.dev.js
-│   │   └── uix-kit.concat.es5.dev.js.map
+│   │   └── uix-kit-rtl.min.js.map
 ├── misc/
 │   ├── screenshots/
 │   └── grid/
@@ -208,8 +209,8 @@ uix-kit/
 │   ├── index.js
 │   ├── index-rtl.js
 │   ├── components/
-│   │   ├── ES5/
-│   │   └── ES6/
+│   │   ├── ES5/  => Third-party plugins adopts pure merge and does not import and export.
+│   │   └── ES6/  => Core modules
 ├── examples/
 │   ├── *.html
 │   ├── assets/
