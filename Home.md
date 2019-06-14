@@ -50,7 +50,7 @@ $ sudo npm install --only=dev --unsafe-perm --production
 $ npm run build
 ```
 
-**Step 5.** When you done, this will spin up a server that can be accessed at
+**Step 5.** When you have done, this will spin up a server that can be accessed at
 
 ```sh
 http://localhost:8080/examples/
@@ -209,7 +209,7 @@ uix-kit/
 │   ├── index.js
 │   ├── index-rtl.js
 │   ├── components/
-│   │   ├── ES5/  => Third-party plugins adopts pure merge and does not import and export.
+│   │   ├── ES5/  => Third-party plugins adopt pure file merger and do not import and export
 │   │   └── ES6/  => Core modules
 ├── examples/
 │   ├── *.html
