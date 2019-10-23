@@ -65,7 +65,12 @@ http://localhost:8080/examples/
 $ sudo chown -R $USER:$(id -gn $USER) /Users/{username}/.config
 ```
 
-**b) Site Info Configuration**
+**b) How to use modules?**
+
+You could custom modules of what to import in `src/components/ES6/_app-load.js` and `src/components/ES6/_app-load-rtl.js`. Because the modules are imported too much, you need to wait at least 5.5 seconds (default value). You can set the compilation wait time in the `webpack.config.js` according to the imported modules you want.
+
+
+**c) Site Info Configuration**
 
 You can update the Placeholders in Templates by modifying the Site Info configuration of `package.json`. Like this:
 
