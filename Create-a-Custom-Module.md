@@ -1,6 +1,4 @@
 
-## How to Create a Custom Module
-
 Assuming you are in your application's root directory and want to create components inside `src/components/ES6/` as you show above. You can create a new directory and name it **demo-module**. 
 
 &#128071;&#128071;&#128071;
