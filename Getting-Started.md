@@ -151,12 +151,24 @@ You can update the Placeholders in Templates by modifying the Site Info configur
 	<!-- Your Plugins & Theme Scripts
 	============================================= -->
 	<script>
-	var REVISION = "1.0.0",
-	APP_ROOTPATH = {
-		"templateUrl": "", //If the file is in the root directory, you can leave it empty. If in another directory, you can write: "/blog"
-		"homeUrl": "", //Eg. https://uiux.cc
-	"ajaxUrl": "" //Eg. https://uiux.cc/wp-admin/admin-ajax.php
-	};
+        /*
+        * Some global vars. DO NOT change these variables names. 
+        * These variables are being used in `uix-kit.min.js`.
+        *    
+        */ 
+		var REVISION     = "1.0.0",
+			APP_ROOTPATH = {
+				"templateUrl" : "", //If the file is in the root directory, you can leave it empty. If in another directory, you can write: "/blog"
+				"homeUrl"     : "",  //Eg. https://uiux.cc
+				"ajaxUrl"     : ""   //Eg. https://uiux.cc/wp-admin/admin-ajax.php
+			};
+        
+
+        /*
+        * Fixed a bug that Cannot read property 'fn' of undefined for jQuery 1.xx.x.
+        *    
+        */
+        window.$ = window.jQuery;
 	</script>
 	<script src="../dist/js/uix-kit.min.js?ver=1.0.0"></script>
 	
