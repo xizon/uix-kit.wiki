@@ -59,7 +59,7 @@ $ sudo chown -R $USER:$(id -gn $USER) /Users/{username}/.config
 
 **b) How to use modules?**
 
-You could custom modules of what to import in `src/components/ES6/_app-load.js` and `src/components/ES6/_app-load-rtl.js`. Because the modules are imported too much, you need to wait at least 5.5 seconds (default value). You can set the compilation wait time in the `webpack.config.js` according to the imported modules you want.
+You could custom modules of what to import in `src/components/_app-load.js` and `src/components/_app-load-rtl.js`. Because the modules are imported too much, you need to wait at least 5.5 seconds (default value). You can set the compilation wait time in the `webpack.config.js` according to the imported modules you want.
 
 
 **c) Site Info Configuration**
@@ -169,6 +169,7 @@ You can update the Placeholders in Templates by modifying the Site Info configur
 
 ### 2\. File Structures
 
+
 ```sh
 
 uix-kit/
@@ -202,11 +203,13 @@ uix-kit/
 │   ├── screenshots/  --------------------- # Screenshots
 │   └── grid/ ----------------------------- # PSD grid system
 ├── src/
+│   ├── third-party-plugins/  ------------------------- # Third-party plugins
 │   ├── components/
-│   │   ├── ES5/  ------------------------- # Third-party plugins adopt pure file merger and do not import and export
-│   │   ├── ES6/_global ------------------- # Generic modules
-│   │   ├── ES6/_main  -------------------- # Customization site file directory (for secondary or new website development)
-│   │   └── ES6/*  ------------------------ # Core functional modules
+│   │   ├── _app-load.js  ------------- # Import your modules to be used
+│   │   ├── _app-load-rtl.js  --------- # Import your RTL modules to be used
+│   │   ├── _global/ ------------------ # Generic modules
+│   │   ├── _main/  ------------------- # Customization site file directory (for secondary or new website development)
+│   │   └── */  ----------------------- # Core functional modules
 ├── examples/                                
 │   ├── *.html  --------------------------- # HTML templates
 │   └── assets/  -------------------------- # Static resource directory
@@ -219,4 +222,5 @@ uix-kit/
 │   │       └── js/
 └──
 ```
+
 
